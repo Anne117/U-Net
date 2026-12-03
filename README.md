@@ -1,3 +1,13 @@
-Реализация архитектуры U-Net
+# U-Net Implementation
 
-Ссылка на скачивание датасета: https://disk.yandex.ru/d/fr95epa3dXmbpg
+Implementation of the U-Net architecture for image segmentation, with a dataset link in the original notes.
+
+**Stack:** Python, PyTorch
+
+## Notes
+
+- Educational segmentation project.
+
+## Кратко по-русски
+
+Реализация архитектуры U-Net для сегментации изображений.
